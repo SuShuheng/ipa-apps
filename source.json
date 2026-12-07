@@ -96,6 +96,50 @@
           "localizedDescription": "2.2.29（Build 1927），要求 iOS 9.0 或以上。"
         }
       ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "在容器内运行 iOS 应用",
+      "localizedDescription": "LiveContainer 是开源的 iOS 应用容器。此条目收录独立版，不含 SideStore。",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#5856D6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/LiveContainer.ipa",
+          "size": 4707271,
+          "minOSVersion": "15.0",
+          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+          "localizedDescription": "3.8.0。下载包的 SHA-256 与上游发行附件一致。"
+        }
+      ]
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "在 iPhone 或 iPad 上设置 SideStore",
+      "localizedDescription": "开源的 SideStore 安装工具。iOS / iPadOS 27 起支持在设备上配对；较早版本需按项目说明准备配对文件。",
+      "iconURL": "https://sideinstaller.net/app-icon.png",
+      "tintColor": "#167D64",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "1",
+          "date": "2026-12-04T08:36:13Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SideInstaller.ipa",
+          "size": 11996821,
+          "minOSVersion": "17.4",
+          "sha256": "620a204073f98705288ad9d29e4b61d312a3579d7daef83fc8d6dc0adcb0627b",
+          "localizedDescription": "2.4.1。下载包的 SHA-256 与上游发行附件一致。"
+        }
+      ]
     }
   ],
   "news": [
