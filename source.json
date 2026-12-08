@@ -219,7 +219,7 @@
       "bundleIdentifier": "com.openminis.ictrl",
       "developerName": "OpenMinis",
       "subtitle": "iOS / iPadOS 自动化测试配套应用",
-      "localizedDescription": "OpenMinis iCTRL 的 iPhone 和 iPad 端配套应用，用于管理经授权的自动化测试连接。自动化执行需另配 iCTRLUITests Runner，本条目不含 Runner。",
+      "localizedDescription": "OpenMinis iCTRL 的 iPhone 和 iPad 端管理应用。自动化执行需另装软件源里的「iCTRL Runner」；如果使用 StikDebug 或 Xcode 挂载 DDI，可不装本管理端。",
       "iconURL": "https://raw.githubusercontent.com/OpenMinis/iCTRL/c1e4268/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
       "tintColor": "#5269DB",
       "category": "utilities",
@@ -233,6 +233,28 @@
           "minOSVersion": "16.0",
           "sha256": "dfbe97c3318ba5f2afa030e4b1f925d5773dbaf52ea911042aaa7cb41f2a9d00",
           "localizedDescription": "上游发行标签 v1.98.16；此配套 IPA 内部版本为 1.0.0（Build 1）。文件 SHA-256 与上游附件一致。"
+        }
+      ]
+    },
+    {
+      "name": "iCTRL Runner",
+      "bundleIdentifier": "com.openminis.ictrl.uitests.xctrunner",
+      "developerName": "OpenMinis",
+      "subtitle": "iCTRL 必需的自动化测试执行端",
+      "localizedDescription": "在自己的 iPhone 或 iPad 上执行授权的 XCUITest 自动化。需要开启开发者模式、挂载 DDI。iCTRL 管理端可选；也可用 StikDebug 或 Xcode 挂载 DDI。请使用支持签名内嵌测试包的新版 SideStore。",
+      "iconURL": "https://raw.githubusercontent.com/OpenMinis/iCTRL/c1e4268/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-10-26T15:06:31Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/iCTRLUITests-Runner.ipa",
+          "size": 1678644,
+          "minOSVersion": "17.0",
+          "sha256": "67450de1524837b137b1ba0175ed16c8850b951ef0127c7c765aa8f3c4702652",
+          "localizedDescription": "上游发行 v1.98.16；Runner IPA 内部版本 1.0（Build 1）。"
         }
       ]
     }
