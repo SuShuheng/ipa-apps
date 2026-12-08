@@ -152,6 +152,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-08",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.6.ipa",
+          "size": 6623689,
+          "minOSVersion": "17.0",
+          "sha256": "0baa0b41f25c01ca0ba8a808ea4d715e414de577c0afa56abf8cd6887078b065",
+          "localizedDescription": "Magpie 支持 Join 登录及原生搜索；协议保存后可编辑，修改地址沿用 Key。支持逐模型设置图像能力、effort 和上下文 Token 上限，第三方视觉模型可接收图片及 PDF，DeepSeek Flash 搜索费用单列。"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "6",
           "date": "2026-12-08",
