@@ -257,6 +257,204 @@
           "localizedDescription": "上游发行 v1.98.16；Runner IPA 内部版本 1.0（Build 1）。"
         }
       ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "UTM Team",
+      "subtitle": "无需 JIT 的虚拟机",
+      "localizedDescription": "在 iPhone 和 iPad 上运行虚拟机。SE 版不使用 JIT，性能低于普通版；不附带系统镜像。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/utm-se.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/UTM-SE-5.0.9-2.ipa",
+          "size": 237418770,
+          "minOSVersion": "15.0",
+          "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "Saber",
+      "bundleIdentifier": "com.adilhanney.saber",
+      "developerName": "Adil Hanney",
+      "subtitle": "跨平台手写笔记",
+      "localizedDescription": "支持手写笔记、标注 PDF 和跨平台使用。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/saber.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.38.0",
+          "buildVersion": "138000",
+          "date": "2026-11-21T20:26:35Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Saber_v1.38.0.ipa",
+          "size": 41255445,
+          "minOSVersion": "15.0",
+          "sha256": "1e488c9ddbad14e1ce1250c277f4b3de063ece22a8ec7d7ac05b64d7bec7e3aa",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "Gopeed",
+      "bundleIdentifier": "com.gopeed.gopeed",
+      "developerName": "GopeedLab",
+      "subtitle": "开源多协议下载器",
+      "localizedDescription": "支持 HTTP、BitTorrent 等下载。本原包包含分享和实时活动两个扩展；签名时会涉及额外 App ID。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/gopeed.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "5",
+          "date": "2026-11-25T23:38:28Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Gopeed-v2.0.0-ios.ipa",
+          "size": 41142054,
+          "minOSVersion": "14.0",
+          "sha256": "9a9c2de9389ef4ecafd4dcb0c53a700895d8222c9021a7e5cc597f86bab22c00",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "Provenance Alpha",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance Emu",
+      "subtitle": "经典主机模拟器 · Alpha",
+      "localizedDescription": "官方无扩展 Alpha（42bbe8f），与稳定版使用不同的 Bundle ID。不含商业游戏 ROM 或 BIOS。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/provenance-alpha.png",
+      "tintColor": "#5269DB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "11573",
+          "date": "2026-12-08T07:03:23Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Provenance-Alpha-42bbe8f-NoExtensions.ipa",
+          "size": 793567441,
+          "minOSVersion": "17.0",
+          "sha256": "7e0a4fae11e2764212b0dd0185f06b0edf899b7ca44e21b5fd663bbcd4b9b5ba",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "PSP 模拟器",
+      "localizedDescription": "开源 PSP 模拟器，使用上游正式发行的免费版，不附带商业 PSP 游戏。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/ppsspp.png",
+      "tintColor": "#5269DB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.20.4",
+          "buildVersion": "1.20.4",
+          "date": "2026-05-16T12:35:08Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "minOSVersion": "11.0",
+          "sha256": "822c7042311ff47710c9148c8edb5aab649cf85ce6ba96b9e8190feb91f45a51",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "ScummVM",
+      "bundleIdentifier": "org.scummvm.scummvm",
+      "developerName": "ScummVM Team",
+      "subtitle": "经典冒险游戏引擎",
+      "localizedDescription": "用于运行经典点击式冒险游戏。原包为上游签名发布的兼容构建；新系统也可用 App Store 版。商业游戏需自行提供正版数据。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/scummvm.png",
+      "tintColor": "#5269DB",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2026.4.0",
+          "buildVersion": "2026.4.0",
+          "date": "2026-10-27T00:00:00Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/scummvm-2026.4.0-ios9-15.5-armv7-arm64-signed.ipa",
+          "size": 148282206,
+          "minOSVersion": "9.0",
+          "sha256": "f2e837993c6f466b55622f9f230cd4b8039e01246fb5824050d26ba54be6df0f",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "Plezy",
+      "bundleIdentifier": "com.edde746.plezy",
+      "developerName": "edde746",
+      "subtitle": "Plex、Jellyfin、Emby 客户端",
+      "localizedDescription": "用一个客户端访问你自己的 Plex、Jellyfin 及 Emby 服务器；应用不提供片源。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/plezy.png",
+      "tintColor": "#5269DB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.26.0",
+          "buildVersion": "160",
+          "date": "2026-11-09T01:46:46Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Plezy-2.26.0.ipa",
+          "size": 58206229,
+          "minOSVersion": "15.5",
+          "sha256": "7b349a751dd34ca906cc8853dc9a8dc84144154b137a2446d669fb1c0ec987f2",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "第三方哔哩哔哩客户端",
+      "localizedDescription": "开源第三方客户端，非哔哩哔哩官方应用。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/piliplus.png",
+      "tintColor": "#5269DB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14T08:11:53Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0",
+          "sha256": "79f2bea84ec9a89dc08cfbb67bc9a1c973a14eb6f58a4e8b90cb70f1f317ff79",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "developerName": "open-ani",
+      "subtitle": "开源追番工具",
+      "localizedDescription": "查看追番进度、同步 Bangumi，支持弹幕和离线缓存。应用并非内容授权方。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/upstream-ipa-icons/animeko.png",
+      "tintColor": "#5269DB",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "6.4.1",
+          "buildVersion": "6.4.199",
+          "date": "2026-11-18T14:44:06Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ani-6.4.1.ipa",
+          "size": 48615556,
+          "minOSVersion": "16.0",
+          "sha256": "ec279f53792f827d203f33daf59a2969b60eec6b7a3d919005a76e9ca65fd069",
+          "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
     }
   ],
   "news": [
