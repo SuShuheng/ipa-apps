@@ -1,0 +1,38 @@
+{
+  "name": "shmarket · LiveContainer + SideStore",
+  "identifier": "com.sushuheng.shmarket.livecontainer-sidestore",
+  "version": 1,
+  "subtitle": "二合一版独立索引",
+  "website": "https://sushuheng.github.io/ipa-apps/",
+  "sourceURL": "https://sushuheng.github.io/ipa-apps/source-livecontainer-sidestore.json",
+  "iconURL": "https://sushuheng.github.io/ipa-apps/assets/shmarket.jpeg",
+  "tintColor": "#5856D6",
+  "featuredApps": [
+    "com.kdt.livecontainer"
+  ],
+  "apps": [
+    {
+      "name": "LiveContainer + SideStore",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "subtitle": "内置 SideStore 的 LiveContainer 夜间版",
+      "localizedDescription": "LiveContainer 与 SideStore 的二合一夜间构建。与独立 LiveContainer 共用 Bundle ID，是替代版本，不作为独立版的自动升级。",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#5856D6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.15",
+          "buildVersion": "3.8.15",
+          "date": "2026-12-08T07:38:03Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/LiveContainer%2BSideStore.ipa",
+          "size": 22028267,
+          "minOSVersion": "15.0",
+          "sha256": "93b87a10032519c51a37b404a5fab6f35633aea80aa439443453952fcf93982c",
+          "localizedDescription": "LiveContainer + SideStore 3.8.15 Nightly，文件与上游夜间版一致。"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

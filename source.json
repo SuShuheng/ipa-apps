@@ -146,11 +146,21 @@
       "bundleIdentifier": "top.sushuheng.seekdeck",
       "developerName": "SuShuheng",
       "subtitle": "可配置服务商的 AI 聊天客户端",
-      "localizedDescription": "基于 DeepSeek 开源 Chat Demo 的独立 iPhone 和 iPad 客户端。支持官方 API Key 和兼容 Anthropic Messages、OpenAI Chat Completions 或 Responses 的第三方服务商。官方账号在独立网页登录。",
+      "localizedDescription": "基于 DeepSeek 开源 Chat Demo 的独立 iPhone 和 iPad 客户端。支持 DeepSeek 官方 API Key、Magpie 和兼容 Anthropic Messages、OpenAI Chat Completions 或 Responses 的自定义服务商。",
       "iconURL": "https://sushuheng.github.io/ipa-apps/assets/shuheng-chat.png",
       "tintColor": "#817DA4",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.1.5",
+          "buildVersion": "6",
+          "date": "2026-12-08",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.5.ipa",
+          "size": 6461934,
+          "minOSVersion": "17.0",
+          "sha256": "45cd2daff4ae7a9172322fc4d72d71e5819d8029ffc4796ef5acacf8607ac117",
+          "localizedDescription": "新增可交互的对话历史图、任意层级分支和删除确认、iPad 可调三栏、模型目录与思考档位、逐轮费用估算及多语言。"
+        },
         {
           "version": "0.1.4",
           "buildVersion": "5",
@@ -170,6 +180,27 @@
           "minOSVersion": "17.0",
           "sha256": "f0203f4d740289af988dad1da2321ae644acd8497ba321b772112fa60f512dc7",
           "localizedDescription": "统一主屏幕和应用内名称为书蘅 Chat，采用白底角色图标。IPA 未签名，需通过 SideStore 等签名安装。"
+        }
+      ]
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "开源番剧浏览与追番工具",
+      "localizedDescription": "基于自定义规则的开源番剧浏览与追番工具。软件不内置节目资源。",
+      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/assets/images/logo/logo_ios.png",
+      "tintColor": "#8757BB",
+      "versions": [
+        {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-08T07:22:10Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "minOSVersion": "15.0",
+          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a",
+          "localizedDescription": "2.4.9（Build 20409），与上游未签名发行包一致。"
         }
       ]
     }
