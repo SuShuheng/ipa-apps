@@ -213,6 +213,28 @@
           "localizedDescription": "2.4.9（Build 20409），与上游未签名发行包一致。"
         }
       ]
+    },
+    {
+      "name": "iCTRL",
+      "bundleIdentifier": "com.openminis.ictrl",
+      "developerName": "OpenMinis",
+      "subtitle": "iOS / iPadOS 自动化测试配套应用",
+      "localizedDescription": "OpenMinis iCTRL 的 iPhone 和 iPad 端配套应用，用于管理经授权的自动化测试连接。自动化执行需另配 iCTRLUITests Runner，本条目不含 Runner。",
+      "iconURL": "https://raw.githubusercontent.com/OpenMinis/iCTRL/c1e4268/iCTRLApp/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-10-26T15:06:31Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/iCTRL.ipa",
+          "size": 8832078,
+          "minOSVersion": "16.0",
+          "sha256": "dfbe97c3318ba5f2afa030e4b1f925d5773dbaf52ea911042aaa7cb41f2a9d00",
+          "localizedDescription": "上游发行标签 v1.98.16；此配套 IPA 内部版本为 1.0.0（Build 1）。文件 SHA-256 与上游附件一致。"
+        }
+      ]
     }
   ],
   "news": [
