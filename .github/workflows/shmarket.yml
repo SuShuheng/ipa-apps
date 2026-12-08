@@ -43,7 +43,7 @@ jobs:
           fi
 
   build:
-    if: (github.event_name == 'release' && !github.event.release.prerelease) || (github.ref == 'refs/heads/main' && !inputs.prepare_release)
+    if: (github.event_name == 'release' && !github.event.release.prerelease && !startsWith(github.event.release.tag_name, 'shuheng-chat-')) || (github.event_name != 'release' && github.ref == 'refs/heads/main' && !inputs.prepare_release)
     runs-on: ubuntu-latest
     permissions:
       contents: write
