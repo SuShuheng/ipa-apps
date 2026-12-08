@@ -140,6 +140,28 @@
           "localizedDescription": "2.4.1。下载包的 SHA-256 与上游发行附件一致。"
         }
       ]
+    },
+    {
+      "name": "书蘅 Chat",
+      "bundleIdentifier": "top.sushuheng.seekdeck",
+      "developerName": "SuShuheng",
+      "subtitle": "可配置服务商的 AI 聊天客户端",
+      "localizedDescription": "基于 DeepSeek 开源 Chat Demo 的独立 iPhone 和 iPad 客户端。支持官方 API Key 和兼容 Anthropic Messages、OpenAI Chat Completions 或 Responses 的第三方服务商。官方账号在独立网页登录。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/shuheng-chat.png",
+      "tintColor": "#817DA4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-08",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.2.ipa",
+          "size": 6289545,
+          "minOSVersion": "17.0",
+          "sha256": "f0203f4d740289af988dad1da2321ae644acd8497ba321b772112fa60f512dc7",
+          "localizedDescription": "统一主屏幕和应用内名称为书蘅 Chat，采用白底角色图标。IPA 未签名，需通过 SideStore 等签名安装。"
+        }
+      ]
     }
   ],
   "news": [
