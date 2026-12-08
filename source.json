@@ -152,6 +152,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-08",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.4.ipa",
+          "size": 6145739,
+          "minOSVersion": "17.0",
+          "sha256": "20b7ba646f76ba1bdce33d52d3b405e27c10706cc58d940995c07874b1e18125",
+          "localizedDescription": "移除全局顶栏；服务商改为侧栏设置的独立页签。支持获得授权后自动填写大致位置、逐条回复的 API 费用估算，以及双指滑选和批量管理对话。官方 API 使用开放平台 Key。"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "date": "2026-12-08",
