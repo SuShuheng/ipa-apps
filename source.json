@@ -152,6 +152,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "11",
+          "size": 7363439,
+          "sha256": "9e45b6977236669aebf68f1b25efc1ab2fb3d94ff21ad8d1c165494800fadd0d",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build11.ipa",
+          "date": "2026-12-09T06:15:25Z",
+          "localizedDescription": "新增设置 → 通用 → 应用更新。支持从 SH Market 检查版本与 Build，手动下载书蘅网盘 IPA，核对大小与 SHA-256 后通过系统分享交给 LiveContainer。安装与替换须用户确认，不上传聊天记录或 API Key。"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "9",
           "date": "2026-12-09T05:58:45Z",
