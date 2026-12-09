@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "21",
+          "size": 8949763,
+          "minOSVersion": "17.0",
+          "sha256": "762f8e1f9747f891af00609ea37e33060b0b2c250ea3070cb340b8d4f2be53aa",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build21.ipa",
+          "date": "2026-12-09T14:34:47Z",
+          "localizedDescription": "新增可调的单轮工具调用上限。DeepSeek、Magpie 搜索支持同轮补查，分步生图可多次调用。修正首个内容词元计时与思考面板收起时机，价格查询支持模型 ID 去前缀匹配。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "20",
           "size": 8942871,
           "minOSVersion": "17.0",
