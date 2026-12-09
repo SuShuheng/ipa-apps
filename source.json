@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "22",
+          "size": 8978293,
+          "minOSVersion": "17.0",
+          "sha256": "ea6a78c3bb699f8865f8663ef2aa3a3f47c5767b90c8587aacf18a7938a9f3bc",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build22.ipa",
+          "date": "2026-12-09T15:01:10Z",
+          "localizedDescription": "下载更新时，检查更新按钮原位显示进度圆环和实时速度。三种智能搜索都改由对话模型按需发起，不再用完整提示词预搜。收紧聊天底部留白，只保留系统安全区。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "21",
           "size": 8949763,
           "minOSVersion": "17.0",
