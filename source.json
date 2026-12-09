@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "13",
+          "minOSVersion": "17.0",
+          "size": 7474543,
+          "sha256": "45fd7f8d5c1fe3f61183bdd28d05d61030a235d5e186712fad6fc9b37109b30f",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build13.ipa",
+          "date": "2026-12-09T07:40:12Z",
+          "localizedDescription": "优化 iPhone 和 iPad 横竖屏图片预览，支持缩放、保存和分享。生图完成后由对话模型在图片上方回复，也可用文字指定历史图片编辑。新增思考展开偏好，长内容限制为屏高的 35%；独立生图及关于应用页，iPhone 设置先显示分类。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "12",
           "size": 7439655,
           "sha256": "d61d6b06f4bb864eb68c5a10691b924a7936ffc7be1100814ea1c4bfffcba1c0",
