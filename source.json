@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "23",
+          "size": 8993208,
+          "minOSVersion": "17.0",
+          "sha256": "4f7cd26771a3551ccd7d7ff917a37d132d3f58d4419b6e6b4d9e4304094b776d",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build23.ipa",
+          "date": "2026-12-09T15:38:13Z",
+          "localizedDescription": "同一轮可分段展示多次思考和工具调用。连续工具调用默认折叠，展开可逐条查看输入与输出。多次生图时，正文只展示对话模型选定交付的图片，未选中的候选仍可在工具详情查看。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "22",
           "size": 8978293,
           "minOSVersion": "17.0",
