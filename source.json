@@ -152,6 +152,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "9",
+          "date": "2026-12-09T05:58:45Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.7-build9.ipa",
+          "size": 7209693,
+          "minOSVersion": "17.0",
+          "sha256": "1bae575778b3665b88ec81fe0c2451a94d308a751ed48b75e5aa3e02c27b3833",
+          "localizedDescription": "修复从后台返回时的白屏，支持本机恢复已保存的文字和生图结果。不部署中转或任务暂存服务，不自动重发未确认的请求。新增 Magpie 生图、改图、多图查看，以及首字时延、解码速度、上下文和服务商额度显示。强退后未保存的结果无法保证找回。"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "8",
           "date": "2026-12-08T11:42:07Z",
