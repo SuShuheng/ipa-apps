@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "14",
+          "minOSVersion": "17.0",
+          "size": 8342357,
+          "sha256": "9d2a4fac465245a826b9b676da22f307b093ac57a062d1514cd881635f0f9479",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build14.ipa",
+          "date": "2026-12-09T08:02:26Z",
+          "localizedDescription": "生图或改图工具报错后，同一对话模型可以修正调用并继续回复；结果不明确时不会自动重发。搜索失败后仍可继续回答。回到前台遇到空白时显示小鸟游六花贴纸和打字动画，页面恢复后自动退出。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "13",
           "minOSVersion": "17.0",
           "size": 7474543,
