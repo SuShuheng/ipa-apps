@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "18",
+          "minOSVersion": "17.0",
+          "size": 8827746,
+          "sha256": "fa1fb6a8e80ec119ddd66807fd561090c5babe20410ec172172469be4099b6c3",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build18.ipa",
+          "date": "2026-12-09T11:38:27Z",
+          "localizedDescription": "添加文档即开始解析，附件显示进度，解析完成后即可发送。PDF 始终处理全部页面。支持视觉的模型直接接收图片，纯文本模型在发送后使用本机 OCR。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "17",
           "minOSVersion": "17.0",
           "size": 8821369,
