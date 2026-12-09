@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "16",
+          "minOSVersion": "17.0",
+          "size": 8613640,
+          "sha256": "327a2dc443c15adae31e77e23e834a5a83998bca4bf8ca92dfa96bd458d16cdb",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build16.ipa",
+          "date": "2026-12-09T10:37:14Z",
+          "localizedDescription": "修复因 MinerU 任务编号校验过严导致的上传中断，并区分上传、查询和下载错误。关闭 MinerU 时，长 PDF 可在设备上按页分批提取文字或 OCR，保留原始页码后合并发送，也可直接指定页码。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "15",
           "minOSVersion": "17.0",
           "size": 8585034,
