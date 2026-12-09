@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "15",
+          "minOSVersion": "17.0",
+          "size": 8585034,
+          "sha256": "13defa49fded94a69c9898657f969b59f6f667785ae95bf2b01060ab1c53691c",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build15.ipa",
+          "date": "2026-12-09T09:42:12Z",
+          "localizedDescription": "新增网络搜索来源选择，支持 MinerU 轻量和精准文档解析；PDF 支持本机压缩、按页拆分和指定页码。修复未启用 MinerU 时的 PDF 附件解析，超出视觉预算时改用本机文字提取或 OCR。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "14",
           "minOSVersion": "17.0",
           "size": 8342357,
