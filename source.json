@@ -152,6 +152,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "20",
+          "size": 8942871,
+          "minOSVersion": "17.0",
+          "sha256": "15afcb97b9f061c22e1e46fe491684640298c830b7c9f743b3ad3b82a07d7b2a",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build20.ipa",
+          "date": "2026-12-09T14:07:54Z",
+          "localizedDescription": "支持 DeepSeek、Magpie 和自定义服务商生成每轮短标题，标题模型可独立选择，只使用本轮提示词。新增 off（不思考）档，区分失败重试和已完成回复的重新生成，改进切换设置及后台返回时的流式回复恢复。"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "19",
           "size": 8952343,
