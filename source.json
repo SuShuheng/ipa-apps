@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "17",
+          "minOSVersion": "17.0",
+          "size": 8821369,
+          "sha256": "6cc8570f1be56ae7f86d87bceba3c03cb7b6b1ef607a6592da818f0f1ca45df5",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build17.ipa",
+          "date": "2026-12-09T11:03:53Z",
+          "localizedDescription": "调整 MinerU 签名上传方式并细分上传失败提示。新增默认关闭的开发者模式，可查看本机脱敏 API 与功能日志，并导出 .log；日志不包含密钥、完整地址、聊天或附件内容。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "16",
           "minOSVersion": "17.0",
           "size": 8613640,
