@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "12",
+          "size": 7439655,
+          "sha256": "d61d6b06f4bb864eb68c5a10691b924a7936ffc7be1100814ea1c4bfffcba1c0",
+          "minOSVersion": "17.0",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build12.ipa",
+          "date": "2026-12-09T07:02:11Z",
+          "localizedDescription": "优化 LiveContainer 回切白屏恢复；应用更新下载后最多 5 分钟确认本机版本。Magpie 搜索说明仅首次显示；生图、改图由对话模型规划，/图像生成 是可选显式指令。改进涂鸦遮罩与图片历史上下文。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "11",
           "size": 7363439,
           "sha256": "9e45b6977236669aebf68f1b25efc1ab2fb3d94ff21ad8d1c165494800fadd0d",
