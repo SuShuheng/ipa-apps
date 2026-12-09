@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.8",
+          "buildVersion": "19",
+          "size": 8952343,
+          "minOSVersion": "17.0",
+          "sha256": "f2467ec17062966cf510d37abb93d953f0ee6214c4a471ed8fe7b957d1d3af42",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build19.ipa",
+          "date": "2026-12-09T13:19:10Z",
+          "localizedDescription": "新增 HTML 离线预览、SVG 成图和代码文件分享。右栏竖屏全屏，返回托块悬浮；横屏分栏。思考框停滑 5 秒后恢复跟随，分轮生成短标题，改进后台回复恢复。"
+        },
+        {
+          "version": "0.1.8",
           "buildVersion": "18",
           "minOSVersion": "17.0",
           "size": 8827746,
