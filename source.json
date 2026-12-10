@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "26",
+          "size": 9202576,
+          "minOSVersion": "17.0",
+          "sha256": "66a66a195556529ae6289198463dd4044dab76779496fd755f4c3fcfff0b1778",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build26.ipa",
+          "date": "2026-12-10T08:00:37Z",
+          "localizedDescription": "WebDAV 支持单独填写同步路径，改进连接错误提示，按设置频率双向同步。左侧栏显示离线、同步中与在线；回到应用时，页面就绪后播完当前贴纸就切回聊天。日志文件名带版本与时间。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "25",
           "size": 9166252,
           "minOSVersion": "17.0",
@@ -160,16 +170,6 @@
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build25.ipa",
           "date": "2026-12-10T07:10:33Z",
           "localizedDescription": "新增 WebDAV 加密聊天同步：支持自设恢复密码、同步文字和附件、可调检测频率及侧栏进度。对话结束后按轮同步；重试创建独立会话分支，不覆盖原回复。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "24",
-          "size": 9008458,
-          "minOSVersion": "17.0",
-          "sha256": "e01a26f853ad12671b26b96742f8c5e0923a9cfb390f68c5314106e090a193f2",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build24.ipa",
-          "date": "2026-12-10T02:02:45Z",
-          "localizedDescription": "可独立调整回复字号。思考与工具合并为总框，支持实时状态、内外层独立折叠和生图点阵。正文可分开展示生成图、编辑结果、代码和 SVG；不同尺寸图片可叠放。分支图只显示居中的轮次标题。"
         }
       ]
     },
@@ -438,6 +438,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.1.9（Build 26）已发布",
+      "identifier": "shuheng-chat-0.1.9-build26",
+      "caption": "新增 WebDAV 独立路径和侧栏三色状态，优化回到应用时的贴纸过渡。",
+      "date": "2026-12-10T08:00:37Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "Erosion-CN 已加入 shmarket",
       "identifier": "erosion-cn-1.0.7",
