@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "28",
+          "size": 9326884,
+          "minOSVersion": "17.0",
+          "sha256": "72e3043570e5a373dfdaeb3c38cd455ec63a08134b0593d3b06fb502142a748e",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build28.ipa",
+          "date": "2026-12-10T11:11:55Z",
+          "localizedDescription": "WebDAV 统一为新版同步方式：空目录自动建库，有库则加入。地址与目录可分别编辑，验证成功即生效，无需重填其他字段。暂停会保留配置；设置开关和密码显示控件已统一。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "27",
           "size": 9318916,
           "minOSVersion": "17.0",
@@ -160,16 +170,6 @@
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build27.ipa",
           "date": "2026-12-10T09:42:23Z",
           "localizedDescription": "测试版：新增可选的 WebDAV 新版同步库，支持多端修改在本地合并。123 云盘与 fnOS 尚待真机验收；原有同步方式仍保留。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "26",
-          "size": 9202576,
-          "minOSVersion": "17.0",
-          "sha256": "66a66a195556529ae6289198463dd4044dab76779496fd755f4c3fcfff0b1778",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build26.ipa",
-          "date": "2026-12-10T08:00:37Z",
-          "localizedDescription": "WebDAV 支持单独填写同步路径，改进连接错误提示，按设置频率双向同步。左侧栏显示离线、同步中与在线；回到应用时，页面就绪后播完当前贴纸就切回聊天。日志文件名带版本与时间。"
         }
       ]
     },
@@ -438,6 +438,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.1.9（Build 28）已发布",
+      "identifier": "shuheng-chat-0.1.9-build28",
+      "caption": "WebDAV 地址、目录可单独修改，验证通过立即生效；统一同步开关与密码控件。",
+      "date": "2026-12-10T11:11:55Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.1.9（Build 27）测试版",
       "identifier": "shuheng-chat-0.1.9-build27",
