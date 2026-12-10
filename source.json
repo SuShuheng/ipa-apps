@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "24",
+          "size": 9008458,
+          "minOSVersion": "17.0",
+          "sha256": "e01a26f853ad12671b26b96742f8c5e0923a9cfb390f68c5314106e090a193f2",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build24.ipa",
+          "date": "2026-12-10T02:02:45Z",
+          "localizedDescription": "可独立调整回复字号。思考与工具合并为总框，支持实时状态、内外层独立折叠和生图点阵。正文可分开展示生成图、编辑结果、代码和 SVG；不同尺寸图片可叠放。分支图只显示居中的轮次标题。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "23",
           "size": 8993208,
           "minOSVersion": "17.0",
