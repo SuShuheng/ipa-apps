@@ -153,6 +153,16 @@
       "versions": [
         {
           "version": "0.1.9",
+          "buildVersion": "25",
+          "size": 9166252,
+          "minOSVersion": "17.0",
+          "sha256": "a3a1836c2010ff8e882c4641d2629d095070bef483e51060811dd569b4f535a4",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build25.ipa",
+          "date": "2026-12-10T07:10:33Z",
+          "localizedDescription": "新增 WebDAV 加密聊天同步：支持自设恢复密码、同步文字和附件、可调检测频率及侧栏进度。对话结束后按轮同步；重试创建独立会话分支，不覆盖原回复。"
+        },
+        {
+          "version": "0.1.9",
           "buildVersion": "24",
           "size": 9008458,
           "minOSVersion": "17.0",
@@ -160,186 +170,6 @@
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build24.ipa",
           "date": "2026-12-10T02:02:45Z",
           "localizedDescription": "可独立调整回复字号。思考与工具合并为总框，支持实时状态、内外层独立折叠和生图点阵。正文可分开展示生成图、编辑结果、代码和 SVG；不同尺寸图片可叠放。分支图只显示居中的轮次标题。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "23",
-          "size": 8993208,
-          "minOSVersion": "17.0",
-          "sha256": "4f7cd26771a3551ccd7d7ff917a37d132d3f58d4419b6e6b4d9e4304094b776d",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build23.ipa",
-          "date": "2026-12-09T15:38:13Z",
-          "localizedDescription": "同一轮可分段展示多次思考和工具调用。连续工具调用默认折叠，展开可逐条查看输入与输出。多次生图时，正文只展示对话模型选定交付的图片，未选中的候选仍可在工具详情查看。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "22",
-          "size": 8978293,
-          "minOSVersion": "17.0",
-          "sha256": "ea6a78c3bb699f8865f8663ef2aa3a3f47c5767b90c8587aacf18a7938a9f3bc",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build22.ipa",
-          "date": "2026-12-09T15:01:10Z",
-          "localizedDescription": "下载更新时，检查更新按钮原位显示进度圆环和实时速度。三种智能搜索都改由对话模型按需发起，不再用完整提示词预搜。收紧聊天底部留白，只保留系统安全区。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "21",
-          "size": 8949763,
-          "minOSVersion": "17.0",
-          "sha256": "762f8e1f9747f891af00609ea37e33060b0b2c250ea3070cb340b8d4f2be53aa",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build21.ipa",
-          "date": "2026-12-09T14:34:47Z",
-          "localizedDescription": "新增可调的单轮工具调用上限。DeepSeek、Magpie 搜索支持同轮补查，分步生图可多次调用。修正首个内容词元计时与思考面板收起时机，价格查询支持模型 ID 去前缀匹配。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "20",
-          "size": 8942871,
-          "minOSVersion": "17.0",
-          "sha256": "15afcb97b9f061c22e1e46fe491684640298c830b7c9f743b3ad3b82a07d7b2a",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build20.ipa",
-          "date": "2026-12-09T14:07:54Z",
-          "localizedDescription": "支持 DeepSeek、Magpie 和自定义服务商生成每轮短标题，标题模型可独立选择，只使用本轮提示词。新增 off（不思考）档，区分失败重试和已完成回复的重新生成，改进切换设置及后台返回时的流式回复恢复。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "19",
-          "size": 8952343,
-          "minOSVersion": "17.0",
-          "sha256": "f2467ec17062966cf510d37abb93d953f0ee6214c4a471ed8fe7b957d1d3af42",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build19.ipa",
-          "date": "2026-12-09T13:19:10Z",
-          "localizedDescription": "新增 HTML 离线预览、SVG 成图和代码文件分享。右栏竖屏全屏，返回托块悬浮；横屏分栏。思考框停滑 5 秒后恢复跟随，分轮生成短标题，改进后台回复恢复。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "18",
-          "minOSVersion": "17.0",
-          "size": 8827746,
-          "sha256": "fa1fb6a8e80ec119ddd66807fd561090c5babe20410ec172172469be4099b6c3",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build18.ipa",
-          "date": "2026-12-09T11:38:27Z",
-          "localizedDescription": "添加文档即开始解析，附件显示进度，解析完成后即可发送。PDF 始终处理全部页面。支持视觉的模型直接接收图片，纯文本模型在发送后使用本机 OCR。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "17",
-          "minOSVersion": "17.0",
-          "size": 8821369,
-          "sha256": "6cc8570f1be56ae7f86d87bceba3c03cb7b6b1ef607a6592da818f0f1ca45df5",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build17.ipa",
-          "date": "2026-12-09T11:03:53Z",
-          "localizedDescription": "调整 MinerU 签名上传方式并细分上传失败提示。新增默认关闭的开发者模式，可查看本机脱敏 API 与功能日志，并导出 .log；日志不包含密钥、完整地址、聊天或附件内容。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "16",
-          "minOSVersion": "17.0",
-          "size": 8613640,
-          "sha256": "327a2dc443c15adae31e77e23e834a5a83998bca4bf8ca92dfa96bd458d16cdb",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build16.ipa",
-          "date": "2026-12-09T10:37:14Z",
-          "localizedDescription": "修复因 MinerU 任务编号校验过严导致的上传中断，并区分上传、查询和下载错误。关闭 MinerU 时，长 PDF 可在设备上按页分批提取文字或 OCR，保留原始页码后合并发送，也可直接指定页码。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "15",
-          "minOSVersion": "17.0",
-          "size": 8585034,
-          "sha256": "13defa49fded94a69c9898657f969b59f6f667785ae95bf2b01060ab1c53691c",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build15.ipa",
-          "date": "2026-12-09T09:42:12Z",
-          "localizedDescription": "新增网络搜索来源选择，支持 MinerU 轻量和精准文档解析；PDF 支持本机压缩、按页拆分和指定页码。修复未启用 MinerU 时的 PDF 附件解析，超出视觉预算时改用本机文字提取或 OCR。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "14",
-          "minOSVersion": "17.0",
-          "size": 8342357,
-          "sha256": "9d2a4fac465245a826b9b676da22f307b093ac57a062d1514cd881635f0f9479",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build14.ipa",
-          "date": "2026-12-09T08:02:26Z",
-          "localizedDescription": "生图或改图工具报错后，同一对话模型可以修正调用并继续回复；结果不明确时不会自动重发。搜索失败后仍可继续回答。回到前台遇到空白时显示小鸟游六花贴纸和打字动画，页面恢复后自动退出。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "13",
-          "minOSVersion": "17.0",
-          "size": 7474543,
-          "sha256": "45fd7f8d5c1fe3f61183bdd28d05d61030a235d5e186712fad6fc9b37109b30f",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build13.ipa",
-          "date": "2026-12-09T07:40:12Z",
-          "localizedDescription": "优化 iPhone 和 iPad 横竖屏图片预览，支持缩放、保存和分享。生图完成后由对话模型在图片上方回复，也可用文字指定历史图片编辑。新增思考展开偏好，长内容限制为屏高的 35%；独立生图及关于应用页，iPhone 设置先显示分类。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "12",
-          "size": 7439655,
-          "sha256": "d61d6b06f4bb864eb68c5a10691b924a7936ffc7be1100814ea1c4bfffcba1c0",
-          "minOSVersion": "17.0",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build12.ipa",
-          "date": "2026-12-09T07:02:11Z",
-          "localizedDescription": "优化 LiveContainer 回切白屏恢复；应用更新下载后最多 5 分钟确认本机版本。Magpie 搜索说明仅首次显示；生图、改图由对话模型规划，/图像生成 是可选显式指令。改进涂鸦遮罩与图片历史上下文。"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "11",
-          "size": 7363439,
-          "sha256": "9e45b6977236669aebf68f1b25efc1ab2fb3d94ff21ad8d1c165494800fadd0d",
-          "minOSVersion": "17.0",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.8-build11.ipa",
-          "date": "2026-12-09T06:15:25Z",
-          "localizedDescription": "新增设置 → 通用 → 应用更新。支持从 SH Market 检查版本与 Build，手动下载书蘅网盘 IPA，核对大小与 SHA-256 后通过系统分享交给 LiveContainer。安装与替换须用户确认，不上传聊天记录或 API Key。"
-        },
-        {
-          "version": "0.1.7",
-          "buildVersion": "9",
-          "date": "2026-12-09T05:58:45Z",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.7-build9.ipa",
-          "size": 7209693,
-          "minOSVersion": "17.0",
-          "sha256": "1bae575778b3665b88ec81fe0c2451a94d308a751ed48b75e5aa3e02c27b3833",
-          "localizedDescription": "修复从后台返回时的白屏，支持本机恢复已保存的文字和生图结果。不部署中转或任务暂存服务，不自动重发未确认的请求。新增 Magpie 生图、改图、多图查看，以及首字时延、解码速度、上下文和服务商额度显示。强退后未保存的结果无法保证找回。"
-        },
-        {
-          "version": "0.1.6",
-          "buildVersion": "8",
-          "date": "2026-12-08T11:42:07Z",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.6-build8.ipa",
-          "size": 6625708,
-          "minOSVersion": "17.0",
-          "sha256": "cd6bb116ff7f690f5f74207378934627379cd0acb016752291c532c635c6ba63",
-          "localizedDescription": "Build 8 修复 Magpie Join，支持显式选择 HTTP／HTTPS，改进代理与域名错误提示。 Magpie 支持 Join 登录及原生搜索；协议保存后可编辑，修改地址沿用 Key。支持逐模型设置图像能力、effort 和上下文 Token 上限，第三方视觉模型可接收图片及 PDF，DeepSeek Flash 搜索费用单列。"
-        },
-        {
-          "version": "0.1.5",
-          "buildVersion": "6",
-          "date": "2026-12-08",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.5.ipa",
-          "size": 6461934,
-          "minOSVersion": "17.0",
-          "sha256": "45cd2daff4ae7a9172322fc4d72d71e5819d8029ffc4796ef5acacf8607ac117",
-          "localizedDescription": "新增可交互的对话历史图、任意层级分支和删除确认、iPad 可调三栏、模型目录与思考档位、逐轮费用估算及多语言。"
-        },
-        {
-          "version": "0.1.4",
-          "buildVersion": "5",
-          "date": "2026-12-08",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.4.ipa",
-          "size": 6145739,
-          "minOSVersion": "17.0",
-          "sha256": "20b7ba646f76ba1bdce33d52d3b405e27c10706cc58d940995c07874b1e18125",
-          "localizedDescription": "移除全局顶栏；服务商改为侧栏设置的独立页签。支持获得授权后自动填写大致位置、逐条回复的 API 费用估算，以及双指滑选和批量管理对话。官方 API 使用开放平台 Key。"
-        },
-        {
-          "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-12-08",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.2.ipa",
-          "size": 6289545,
-          "minOSVersion": "17.0",
-          "sha256": "f0203f4d740289af988dad1da2321ae644acd8497ba321b772112fa60f512dc7",
-          "localizedDescription": "统一主屏幕和应用内名称为书蘅 Chat，采用白底角色图标。IPA 未签名，需通过 SideStore 等签名安装。"
         }
       ]
     },
