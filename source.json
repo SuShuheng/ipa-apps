@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "29",
-          "size": 9326884,
+          "buildVersion": "30",
+          "size": 9491377,
           "minOSVersion": "17.0",
-          "sha256": "6aafe43ceea5e8ce6c41c04b326f238e9999e69b873eea2e3bdfb8d108bdb234",
+          "sha256": "46fa44c2f9fc0e8d05e919d176466f384d7ac7616e8c399ec89f38586768def8",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-10T11:30:01Z",
-          "localizedDescription": "WebDAV 统一为新版同步方式：空目录自动建库，有库则加入。地址与目录可分别编辑，验证成功即生效，无需重填其他字段。暂停会保留配置；设置开关和密码显示控件已统一。"
+          "date": "2026-12-11T13:10:46Z",
+          "localizedDescription": "修复 iPhone 和 iPad 点拍照闪退，附件支持拍照、相册和文件三种入口；增强相机授权和临时文件清理。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：相机与附件修复",
+      "identifier": "shuheng-chat-020-build30-attachments",
+      "caption": "修复 iPhone 和 iPad 点拍照闪退，附件支持拍照、相册和文件三种入口；增强相机授权和临时文件清理。",
+      "date": "2026-12-11T13:10:46Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "网盘 IPA 已同步：LiveContainer 二合一版更新",
       "identifier": "pan-ipa-sync-lc-3.8.15-nightly",
