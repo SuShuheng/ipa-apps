@@ -15,24 +15,33 @@
       "name": "LiveContainer + SideStore",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
-      "subtitle": "内置 SideStore 的 LiveContainer 稳定版",
-      "localizedDescription": "LiveContainer 与 SideStore 的二合一稳定版。与独立 LiveContainer 共用 Bundle ID，请按需二选一。",
+      "subtitle": "内置 SideStore 的 LiveContainer Nightly",
+      "localizedDescription": "LiveContainer 与 SideStore 的二合一 Nightly 测试版。与独立 LiveContainer 共用 Bundle ID，请按需二选一。",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#5856D6",
       "category": "utilities",
       "versions": [
         {
-          "version": "3.8.0",
-          "buildVersion": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/LiveContainer%2BSideStore-3.8.0.ipa",
-          "size": 35403538,
+          "version": "3.8.15",
+          "buildVersion": "3.8.15",
+          "date": "2026-12-05T05:58:10Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/LiveContainer%2BSideStore.ipa",
+          "size": 22028267,
           "minOSVersion": "15.0",
-          "sha256": "97dc0fd2202fd4460efcab389943b8d5fdbb4988efff76b116b92b84a4662425",
-          "localizedDescription": "LiveContainer + SideStore 3.8.0 稳定版。安装包 SHA-256 与上游正式发行附件一致。"
+          "sha256": "93b87a10032519c51a37b404a5fab6f35633aea80aa439443453952fcf93982c",
+          "localizedDescription": "LiveContainer + SideStore 3.8.15 Nightly 测试版。SHA-256 已与官方 Nightly 附件核对；不是 3.8.0 稳定版。"
         }
       ]
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "网盘 IPA 已同步：LiveContainer 二合一版更新",
+      "identifier": "lc-sidestore-3.8.15-nightly",
+      "caption": "二合一可选源更新为官方 3.8.15 Nightly；3.8.0 独立版保留，同 Bundle ID 的两个版本不会重复列在同一源。",
+      "date": "2026-12-11T08:56:58Z",
+      "tintColor": "#5856D6",
+      "appID": "com.kdt.livecontainer"
+    }
+  ]
 }

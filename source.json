@@ -429,6 +429,14 @@
   ],
   "news": [
     {
+      "title": "网盘 IPA 已同步：LiveContainer 二合一版更新",
+      "identifier": "pan-ipa-sync-lc-3.8.15-nightly",
+      "caption": "二合一可选源更新为官方 3.8.15 Nightly；3.8.0 独立版保留，同 Bundle ID 的两个版本不会重复列在同一源。",
+      "date": "2026-12-11T08:56:58Z",
+      "tintColor": "#5856D6",
+      "appID": "com.kdt.livecontainer"
+    },
+    {
       "title": "书蘅 Chat 仅保留 0.2.0 正式版",
       "identifier": "shuheng-chat-latest-stable-only",
       "caption": "安装索引只提供最新正式版，旧测试构建与回退安装包已下架。",
