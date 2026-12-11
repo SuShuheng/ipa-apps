@@ -160,16 +160,6 @@
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
           "date": "2026-12-10T11:30:01Z",
           "localizedDescription": "WebDAV 统一为新版同步方式：空目录自动建库，有库则加入。地址与目录可分别编辑，验证成功即生效，无需重填其他字段。暂停会保留配置；设置开关和密码显示控件已统一。"
-        },
-        {
-          "version": "0.1.9",
-          "buildVersion": "28",
-          "size": 9326884,
-          "minOSVersion": "17.0",
-          "sha256": "72e3043570e5a373dfdaeb3c38cd455ec63a08134b0593d3b06fb502142a748e",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.1.9-build28.ipa",
-          "date": "2026-12-10T11:11:55Z",
-          "localizedDescription": "WebDAV 统一为新版同步方式：空目录自动建库，有库则加入。地址与目录可分别编辑，验证成功即生效，无需重填其他字段。暂停会保留配置；设置开关和密码显示控件已统一。"
         }
       ]
     },
@@ -438,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 仅保留 0.2.0 正式版",
+      "identifier": "shuheng-chat-latest-stable-only",
+      "caption": "安装索引只提供最新正式版，旧测试构建与回退安装包已下架。",
+      "date": "2026-12-11T08:29:55Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0 正式版已发布",
       "identifier": "shuheng-chat-0.2.0",
