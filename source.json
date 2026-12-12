@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "30",
-          "size": 9491377,
+          "buildVersion": "31",
+          "size": 9505435,
           "minOSVersion": "17.0",
-          "sha256": "46fa44c2f9fc0e8d05e919d176466f384d7ac7616e8c399ec89f38586768def8",
+          "sha256": "5224a02fdd8bee56618d708f395b74e6f3bfe521c522ce2d894053471b6a6ee8",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-11T13:10:46Z",
-          "localizedDescription": "修复 iPhone 和 iPad 点拍照闪退，附件支持拍照、相册和文件三种入口；增强相机授权和临时文件清理。"
+          "date": "2026-12-12T05:32:31Z",
+          "localizedDescription": "新增对话设置折叠分组、右缘左滑打开分支图，以及默认关闭的正文自动朗读，跳过代码和图片。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：自动朗读与侧滑分支图",
+      "identifier": "shuheng-chat-020-build31-auto-read",
+      "caption": "新增对话设置折叠分组、右缘左滑打开分支图，以及默认关闭的正文自动朗读，跳过代码和图片。",
+      "date": "2026-12-12T05:32:31Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：相机与附件修复",
       "identifier": "shuheng-chat-020-build30-attachments",
