@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "36",
-          "size": 9637431,
+          "buildVersion": "37",
+          "size": 9664880,
           "minOSVersion": "17.0",
-          "sha256": "1d9abf65d94be0894e4423e2ed283d88f98b4b578ed34291e9b26f92a3b6eff2",
+          "sha256": "affcc64003f3cca2b3e0cf32f90e8ccf1d8109e6d671830fe4f51f53fbba53cb",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T17:28:02Z",
-          "localizedDescription": "新增 Magpie 账单简览和全屏交互报表，提供费用、总 Token、API 调用次数、逐笔用量与交互图表。账单在本机渲染，不提供给对话模型。"
+          "date": "2026-12-12T17:41:00Z",
+          "localizedDescription": "Magpie 账单按日显示模型彩色堆叠柱，点区段可看 Token、费用和占比。修复当前密钥用量汇总与周期读取。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：Magpie 本地账单",
+      "identifier": "shuheng-chat-020-build37-stacked-billing",
+      "caption": "Magpie 账单按日显示模型彩色堆叠柱，点区段可看 Token、费用和占比。修复当前密钥用量汇总与周期读取。",
+      "date": "2026-12-12T17:41:00Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：Magpie 本地账单",
       "identifier": "shuheng-chat-020-build36-local-billing",
