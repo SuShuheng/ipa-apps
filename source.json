@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "34",
-          "size": 9529277,
+          "buildVersion": "36",
+          "size": 9637431,
           "minOSVersion": "17.0",
-          "sha256": "568c846bc9dbbb609d9dad0520cdac5412b0426a57bf017118667fcb8c1a68ce",
+          "sha256": "1d9abf65d94be0894e4423e2ed283d88f98b4b578ed34291e9b26f92a3b6eff2",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T14:53:29Z",
-          "localizedDescription": "聊天底部优先显示 Magpie 网关密钥的剩余额度、总额度和周期。单轮费用仍按原方式估算。"
+          "date": "2026-12-12T17:28:02Z",
+          "localizedDescription": "新增 Magpie 账单简览和全屏交互报表，提供费用、总 Token、API 调用次数、逐笔用量与交互图表。账单在本机渲染，不提供给对话模型。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：Magpie 本地账单",
+      "identifier": "shuheng-chat-020-build36-local-billing",
+      "caption": "新增 Magpie 账单简览和全屏交互报表，提供费用、总 Token、API 调用次数、逐笔用量与交互图表。账单在本机渲染，不提供给对话模型。",
+      "date": "2026-12-12T17:28:02Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：Magpie 网关额度",
       "identifier": "shuheng-chat-020-build34-magpie-quota",
