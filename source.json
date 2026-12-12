@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "32",
-          "size": 9512653,
+          "buildVersion": "33",
+          "size": 9526931,
           "minOSVersion": "17.0",
-          "sha256": "f4ac6491a3df6a508e2b294b81bd0eac410530a8f18cc3739426cd068c427f22",
+          "sha256": "4d02002a213b069336405fe693644fb6a4e60ee552cc1dbe10ca996c79434d85",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T06:20:34Z",
-          "localizedDescription": "统一设置折叠组件；同步和工具回复支持复制、朗读、费用和性能；同步图片可引用到下一轮。"
+          "date": "2026-12-12T12:16:34Z",
+          "localizedDescription": "发现新版时弹出更新说明。支持立即下载并交给安装工具，也可暂缓到下次启动。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：新版提醒和一键更新",
+      "identifier": "shuheng-chat-020-build33-update-prompt",
+      "caption": "发现新版时弹出更新说明。支持立即下载并交给安装工具，也可暂缓到下次启动。",
+      "date": "2026-12-12T12:16:34Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：统一设置与同步图片引用",
       "identifier": "shuheng-chat-020-build32-settings-and-sync",
