@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "33",
-          "size": 9526931,
+          "buildVersion": "34",
+          "size": 9529277,
           "minOSVersion": "17.0",
-          "sha256": "4d02002a213b069336405fe693644fb6a4e60ee552cc1dbe10ca996c79434d85",
+          "sha256": "568c846bc9dbbb609d9dad0520cdac5412b0426a57bf017118667fcb8c1a68ce",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T12:16:34Z",
-          "localizedDescription": "发现新版时弹出更新说明。支持立即下载并交给安装工具，也可暂缓到下次启动。"
+          "date": "2026-12-12T14:53:29Z",
+          "localizedDescription": "聊天底部优先显示 Magpie 网关密钥的剩余额度、总额度和周期。单轮费用仍按原方式估算。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：Magpie 网关额度",
+      "identifier": "shuheng-chat-020-build34-magpie-quota",
+      "caption": "聊天底部优先显示 Magpie 网关密钥的剩余额度、总额度和周期。单轮费用仍按原方式估算。",
+      "date": "2026-12-12T14:53:29Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：新版提醒和一键更新",
       "identifier": "shuheng-chat-020-build33-update-prompt",
