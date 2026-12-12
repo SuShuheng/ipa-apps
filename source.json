@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "31",
-          "size": 9505435,
+          "buildVersion": "32",
+          "size": 9512653,
           "minOSVersion": "17.0",
-          "sha256": "5224a02fdd8bee56618d708f395b74e6f3bfe521c522ce2d894053471b6a6ee8",
+          "sha256": "f4ac6491a3df6a508e2b294b81bd0eac410530a8f18cc3739426cd068c427f22",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T05:32:31Z",
-          "localizedDescription": "新增对话设置折叠分组、右缘左滑打开分支图，以及默认关闭的正文自动朗读，跳过代码和图片。"
+          "date": "2026-12-12T06:20:34Z",
+          "localizedDescription": "统一设置折叠组件；同步和工具回复支持复制、朗读、费用和性能；同步图片可引用到下一轮。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：统一设置与同步图片引用",
+      "identifier": "shuheng-chat-020-build32-settings-and-sync",
+      "caption": "统一设置折叠组件；同步和工具回复支持复制、朗读、费用和性能；同步图片可引用到下一轮。",
+      "date": "2026-12-12T06:20:34Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：自动朗读与侧滑分支图",
       "identifier": "shuheng-chat-020-build31-auto-read",
