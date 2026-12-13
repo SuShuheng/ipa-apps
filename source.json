@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "37",
-          "size": 9664880,
+          "buildVersion": "38",
+          "size": 9672457,
           "minOSVersion": "17.0",
-          "sha256": "affcc64003f3cca2b3e0cf32f90e8ccf1d8109e6d671830fe4f51f53fbba53cb",
+          "sha256": "472cac852397e8141f8c0de099a273022168ce9efd53328b6469cec79cbada3c",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-12T17:41:00Z",
-          "localizedDescription": "Magpie 账单按日显示模型彩色堆叠柱，点区段可看 Token、费用和占比。修复当前密钥用量汇总与周期读取。"
+          "date": "2026-12-13T01:45:05Z",
+          "localizedDescription": "修复 GPT Responses 工具循环后正文、HTML/SVG 被归到思考区或遗漏的问题；公开状态摘要只显示在折叠的思考栏右侧。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：修复 GPT 回复显示",
+      "identifier": "shuheng-chat-020-build38-gpt-responses",
+      "caption": "修复 GPT Responses 工具循环后正文、HTML/SVG 被归到思考区或遗漏的问题；公开状态摘要只显示在折叠的思考栏右侧。",
+      "date": "2026-12-13T01:45:05Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：Magpie 本地账单",
       "identifier": "shuheng-chat-020-build37-stacked-billing",
