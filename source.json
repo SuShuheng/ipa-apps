@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "47",
-          "size": 10753396,
+          "buildVersion": "48",
+          "size": 10768437,
           "minOSVersion": "17.0",
-          "sha256": "f1ccb192af460bfa0db3f5c0d2ebacfe160280dd4ee4100e753026345f348e62",
+          "sha256": "a038cb9b692d617dae191a73cdf1fbfb5fd1d222f17b499c748a715ba27e76ff",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T13:25:00Z",
-          "localizedDescription": "第一段思考开始即显示独立思考框，广义思考框可展开；长时间思考时，右侧持续显示最新片段。仅提供公开摘要的模型会标为“思考摘要”，各段结束后独立收起。"
+          "date": "2026-12-13T15:31:41Z",
+          "localizedDescription": "收到首个有效内容前显示透明连接点阵；运行中只显示最新摘要或工具状态；结束后显示均匀点阵和耗时。有工具记录或狭义思考内容才可展开。iPad 和安卓平板的历史面板改为固定宽度的液态玻璃浮层，保留当前页面和草稿。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：工作状态与平板历史浮层",
+      "identifier": "shuheng-chat-020-build48-work-and-tablet-history",
+      "caption": "收到首个有效内容前显示透明连接点阵；运行中只显示最新摘要或工具状态；结束后显示均匀点阵和耗时。有工具记录或狭义思考内容才可展开。iPad 和安卓平板的历史面板改为固定宽度的液态玻璃浮层，保留当前页面和草稿。",
+      "date": "2026-12-13T15:31:41Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：修复思考框与长流预览",
       "identifier": "shuheng-chat-020-build47-streaming-thinking",
