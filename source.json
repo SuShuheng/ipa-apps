@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "42",
-          "size": 9899211,
+          "buildVersion": "43",
+          "size": 9931948,
           "minOSVersion": "17.0",
-          "sha256": "8de894937cd577a71fffcbac95eb75ff0b256414b61257a1c3c776567c84ddcb",
+          "sha256": "c0312d1d08ea8874e749588e2ca5e9619c068625422d21f19e5c192e7cf82a67",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T05:30:11Z",
-          "localizedDescription": "Magpie 账单默认查询全部日期，可按起止日期筛选。重做浅色与深色账单页、折线图、堆叠柱和模型排行，并修复同一会话中再次生图。"
+          "date": "2026-12-13T07:20:47Z",
+          "localizedDescription": "广义思考框持续计算等待工具的时间，正文开始后锁定用时；思考摘要常驻标题右侧，会话列表标记运行状态。内置工具上限可设为 30 次，默认仍为 4 次，并修复生图、账单、WebDAV 同步与 Android 文档解析。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：工具等待计时与会话状态",
+      "identifier": "shuheng-chat-020-build43-turn-timing",
+      "caption": "广义思考框持续计算等待工具的时间，正文开始后锁定用时；思考摘要常驻标题右侧，会话列表标记运行状态。内置工具上限可设为 30 次，默认仍为 4 次，并修复生图、账单、WebDAV 同步与 Android 文档解析。",
+      "date": "2026-12-13T07:20:47Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：全量账单与双主题图表",
       "identifier": "shuheng-chat-020-build42-billing-and-repeat-images",
