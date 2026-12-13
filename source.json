@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "43",
-          "size": 9931948,
+          "buildVersion": "44",
+          "size": 9960850,
           "minOSVersion": "17.0",
-          "sha256": "c0312d1d08ea8874e749588e2ca5e9619c068625422d21f19e5c192e7cf82a67",
+          "sha256": "1ec569e83c4e6cd03f7d679379d1f629db5779545e39faa7e8046ec9826425e2",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T07:20:47Z",
-          "localizedDescription": "广义思考框持续计算等待工具的时间，正文开始后锁定用时；思考摘要常驻标题右侧，会话列表标记运行状态。内置工具上限可设为 30 次，默认仍为 4 次，并修复生图、账单、WebDAV 同步与 Android 文档解析。"
+          "date": "2026-12-13T09:09:19Z",
+          "localizedDescription": "重做液态玻璃底栏与输入框：历史、对话、分支、设置各自全屏；支持模型与思考等级双层菜单以及 /image。新增「设置 → 工具」，智能搜索默认开启并保留已有选择。账单图表和请求明细并入设置页，修复思考摘要显示与窄屏溢出。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：液态玻璃改版与账单图表",
+      "identifier": "shuheng-chat-020-build44-liquid-glass",
+      "caption": "重做液态玻璃底栏与输入框：历史、对话、分支、设置各自全屏；支持模型与思考等级双层菜单以及 /image。新增「设置 → 工具」，智能搜索默认开启并保留已有选择。账单图表和请求明细并入设置页，修复思考摘要显示与窄屏溢出。",
+      "date": "2026-12-13T09:09:19Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：工具等待计时与会话状态",
       "identifier": "shuheng-chat-020-build43-turn-timing",
