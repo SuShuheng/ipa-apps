@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "40",
-          "size": 9765287,
+          "buildVersion": "41",
+          "size": 9872949,
           "minOSVersion": "17.0",
-          "sha256": "58e4bf1593cecbb4e4e7b10b68fc77fa1997ace9e50be90548ae5614e5aa105e",
+          "sha256": "1b951793aa5fab77304440ad56a0e8b46b7773ebc3b14b60091622311af92cd2",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T02:52:26Z",
-          "localizedDescription": "修复 iOS 后台许可到期时主动取消生图的问题，保留已经提交的回复和工具请求；修复 Magpie 有模型报价和用量却不显示费用估算的问题。"
+          "date": "2026-12-13T04:06:20Z",
+          "localizedDescription": "修复 GPT 公开思考摘要混入正文：展开和收起时均显示在思考框标题右侧。 iOS／iPadOS 可在生图设置中启用 Magpie 后台取图；仅用原任务 ID 取回图片，不重复生成，不暂存正文。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：GPT 思考摘要与后台取图",
+      "identifier": "shuheng-chat-020-build41-gpt-summary-magpie-images",
+      "caption": "修复 GPT 公开思考摘要混入正文：展开和收起时均显示在思考框标题右侧。 iOS／iPadOS 可在生图设置中启用 Magpie 后台取图；仅用原任务 ID 取回图片，不重复生成，不暂存正文。",
+      "date": "2026-12-13T04:06:20Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：后台请求与 Magpie 费用修复",
       "identifier": "shuheng-chat-020-build40-background-magpie-cost",
