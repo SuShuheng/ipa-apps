@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "48",
-          "size": 10768437,
+          "buildVersion": "49",
+          "size": 10792183,
           "minOSVersion": "17.0",
-          "sha256": "a038cb9b692d617dae191a73cdf1fbfb5fd1d222f17b499c748a715ba27e76ff",
+          "sha256": "e1155253d2c5e0382c7a304931bf61b9bfb5ef60ccfb84d633a3542c95533502",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T15:31:41Z",
-          "localizedDescription": "收到首个有效内容前显示透明连接点阵；运行中只显示最新摘要或工具状态；结束后显示均匀点阵和耗时。有工具记录或狭义思考内容才可展开。iPad 和安卓平板的历史面板改为固定宽度的液态玻璃浮层，保留当前页面和草稿。"
+          "date": "2026-12-13T15:58:32Z",
+          "localizedDescription": "新增安全 SVG 动画预览和 GIF 保存、分享；公开思考摘要支持行内 Markdown。更新提示改为深浅色液态玻璃样式，进度条显示实时下载速度；修正平板历史侧栏打开时 Dock 周围的遮罩。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：SVG 动图与新版更新提示",
+      "identifier": "shuheng-chat-020-build49-animated-svg-update-speed",
+      "caption": "新增安全 SVG 动画预览和 GIF 保存、分享；公开思考摘要支持行内 Markdown。更新提示改为深浅色液态玻璃样式，进度条显示实时下载速度；修正平板历史侧栏打开时 Dock 周围的遮罩。",
+      "date": "2026-12-13T15:58:32Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：工作状态与平板历史浮层",
       "identifier": "shuheng-chat-020-build48-work-and-tablet-history",
