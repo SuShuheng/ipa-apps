@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "45",
-          "size": 9976432,
+          "buildVersion": "46",
+          "size": 10749256,
           "minOSVersion": "17.0",
-          "sha256": "58cf9491549b0de76bc5de6d8b421da932a9f800fbb22a1ed084c2164216107f",
+          "sha256": "57b59e5d12333944b769e90cecdee67abf138f6a9521c2113a85dddc9bdc9c58",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T10:18:15Z",
-          "localizedDescription": "新增 70%–120% 页面缩放，独立于回复字号。账单支持浮动日期筛选和单行模型用量展示；无法读取专属账单时明确提示。广义思考框保留最新预览，逐段思考完成后自动折叠。HTML 预览自适应并支持全屏及两级右滑返回。"
+          "date": "2026-12-13T11:03:43Z",
+          "localizedDescription": "修复 HTML 全屏左侧返回托块。页面缩放改用 70%–120% 六档下拉选项，与回复字号独立。Magpie 账单加载时显示轮换贴纸，确认无额度限制的网关密钥显示 VIP 提示。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：全屏返回、缩放档位与账单贴纸",
+      "identifier": "shuheng-chat-020-build46-html-zoom-billing",
+      "caption": "修复 HTML 全屏左侧返回托块。页面缩放改用 70%–120% 六档下拉选项，与回复字号独立。Magpie 账单加载时显示轮换贴纸，确认无额度限制的网关密钥显示 VIP 提示。",
+      "date": "2026-12-13T11:03:43Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：页面缩放和全屏 HTML 预览",
       "identifier": "shuheng-chat-020-build45-adaptive-views",
