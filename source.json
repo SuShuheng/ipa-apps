@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "41",
-          "size": 9872949,
+          "buildVersion": "42",
+          "size": 9899211,
           "minOSVersion": "17.0",
-          "sha256": "1b951793aa5fab77304440ad56a0e8b46b7773ebc3b14b60091622311af92cd2",
+          "sha256": "8de894937cd577a71fffcbac95eb75ff0b256414b61257a1c3c776567c84ddcb",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T04:06:20Z",
-          "localizedDescription": "修复 GPT 公开思考摘要混入正文：展开和收起时均显示在思考框标题右侧。 iOS／iPadOS 可在生图设置中启用 Magpie 后台取图；仅用原任务 ID 取回图片，不重复生成，不暂存正文。"
+          "date": "2026-12-13T05:30:11Z",
+          "localizedDescription": "Magpie 账单默认查询全部日期，可按起止日期筛选。重做浅色与深色账单页、折线图、堆叠柱和模型排行，并修复同一会话中再次生图。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：全量账单与双主题图表",
+      "identifier": "shuheng-chat-020-build42-billing-and-repeat-images",
+      "caption": "Magpie 账单默认查询全部日期，可按起止日期筛选。重做浅色与深色账单页、折线图、堆叠柱和模型排行，并修复同一会话中再次生图。",
+      "date": "2026-12-13T05:30:11Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：GPT 思考摘要与后台取图",
       "identifier": "shuheng-chat-020-build41-gpt-summary-magpie-images",
