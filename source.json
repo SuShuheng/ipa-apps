@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "50",
-          "size": 10793183,
+          "buildVersion": "51",
+          "size": 11695388,
           "minOSVersion": "17.0",
-          "sha256": "d7bdeb221a96796784abf92d403af8cdc8c0194f0c4e7582564cc694fee6ebcb",
+          "sha256": "5ba40c1c8984c95fe6f464f61513ffe6e49c14772aa7d12f868e4fc0a30eedea",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T16:42:31Z",
-          "localizedDescription": "修复 OpenAI Responses、Chat Completions 和 Anthropic Messages 中正文先到、推理继续时的显示问题。提前输出的正文不再被折入工作框；公开摘要只显示最新片段，且不会生成狭义思考框。"
+          "date": "2026-12-13T17:32:55Z",
+          "localizedDescription": "侧栏支持将单条或所选多条对话导出为 DeepSeek ZIP；修复 DeepSeek 首段明文推理的展开入口，保持 GPT 公开摘要与正文分离；修复 Three.js 0.160.0 网页预览，可离线加载内置 3D 模块。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：对话 ZIP 导出与预览修复",
+      "identifier": "shuheng-chat-020-build51-chat-export-and-preview",
+      "caption": "侧栏支持将单条或所选多条对话导出为 DeepSeek ZIP；修复 DeepSeek 首段明文推理的展开入口，保持 GPT 公开摘要与正文分离；修复 Three.js 0.160.0 网页预览，可离线加载内置 3D 模块。",
+      "date": "2026-12-13T17:32:55Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：修复流式正文与工作框显示",
       "identifier": "shuheng-chat-020-build50-streamed-prose",
