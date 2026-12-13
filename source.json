@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "44",
-          "size": 9960850,
+          "buildVersion": "45",
+          "size": 9976432,
           "minOSVersion": "17.0",
-          "sha256": "1ec569e83c4e6cd03f7d679379d1f629db5779545e39faa7e8046ec9826425e2",
+          "sha256": "58cf9491549b0de76bc5de6d8b421da932a9f800fbb22a1ed084c2164216107f",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T09:09:19Z",
-          "localizedDescription": "重做液态玻璃底栏与输入框：历史、对话、分支、设置各自全屏；支持模型与思考等级双层菜单以及 /image。新增「设置 → 工具」，智能搜索默认开启并保留已有选择。账单图表和请求明细并入设置页，修复思考摘要显示与窄屏溢出。"
+          "date": "2026-12-13T10:18:15Z",
+          "localizedDescription": "新增 70%–120% 页面缩放，独立于回复字号。账单支持浮动日期筛选和单行模型用量展示；无法读取专属账单时明确提示。广义思考框保留最新预览，逐段思考完成后自动折叠。HTML 预览自适应并支持全屏及两级右滑返回。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：页面缩放和全屏 HTML 预览",
+      "identifier": "shuheng-chat-020-build45-adaptive-views",
+      "caption": "新增 70%–120% 页面缩放，独立于回复字号。账单支持浮动日期筛选和单行模型用量展示；无法读取专属账单时明确提示。广义思考框保留最新预览，逐段思考完成后自动折叠。HTML 预览自适应并支持全屏及两级右滑返回。",
+      "date": "2026-12-13T10:18:15Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：液态玻璃改版与账单图表",
       "identifier": "shuheng-chat-020-build44-liquid-glass",
