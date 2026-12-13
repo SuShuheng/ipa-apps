@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "39",
-          "size": 9763384,
+          "buildVersion": "40",
+          "size": 9765287,
           "minOSVersion": "17.0",
-          "sha256": "3bc2d8081ca4110933eb6b6f4cf684094fa5ad51cc6688dc26df106df88d8df3",
+          "sha256": "58e4bf1593cecbb4e4e7b10b68fc77fa1997ace9e50be90548ae5614e5aa105e",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T02:12:54Z",
-          "localizedDescription": "独立安装版接入系统后台 App 刷新。iOS/iPadOS 26 或更新版本在系统允许时可继续已发起的整轮对话；恢复时不会重复发出已经提交的请求。"
+          "date": "2026-12-13T02:52:26Z",
+          "localizedDescription": "修复 iOS 后台许可到期时主动取消生图的问题，保留已经提交的回复和工具请求；修复 Magpie 有模型报价和用量却不显示费用估算的问题。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：后台请求与 Magpie 费用修复",
+      "identifier": "shuheng-chat-020-build40-background-magpie-cost",
+      "caption": "修复 iOS 后台许可到期时主动取消生图的问题，保留已经提交的回复和工具请求；修复 Magpie 有模型报价和用量却不显示费用估算的问题。",
+      "date": "2026-12-13T02:52:26Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：后台刷新与继续对话",
       "identifier": "shuheng-chat-020-build39-background-refresh",
