@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "49",
-          "size": 10792183,
+          "buildVersion": "50",
+          "size": 10793183,
           "minOSVersion": "17.0",
-          "sha256": "e1155253d2c5e0382c7a304931bf61b9bfb5ef60ccfb84d633a3542c95533502",
+          "sha256": "d7bdeb221a96796784abf92d403af8cdc8c0194f0c4e7582564cc694fee6ebcb",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T15:58:32Z",
-          "localizedDescription": "新增安全 SVG 动画预览和 GIF 保存、分享；公开思考摘要支持行内 Markdown。更新提示改为深浅色液态玻璃样式，进度条显示实时下载速度；修正平板历史侧栏打开时 Dock 周围的遮罩。"
+          "date": "2026-12-13T16:42:31Z",
+          "localizedDescription": "修复 OpenAI Responses、Chat Completions 和 Anthropic Messages 中正文先到、推理继续时的显示问题。提前输出的正文不再被折入工作框；公开摘要只显示最新片段，且不会生成狭义思考框。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：修复流式正文与工作框显示",
+      "identifier": "shuheng-chat-020-build50-streamed-prose",
+      "caption": "修复 OpenAI Responses、Chat Completions 和 Anthropic Messages 中正文先到、推理继续时的显示问题。提前输出的正文不再被折入工作框；公开摘要只显示最新片段，且不会生成狭义思考框。",
+      "date": "2026-12-13T16:42:31Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：SVG 动图与新版更新提示",
       "identifier": "shuheng-chat-020-build49-animated-svg-update-speed",
