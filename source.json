@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "46",
-          "size": 10749256,
+          "buildVersion": "47",
+          "size": 10753396,
           "minOSVersion": "17.0",
-          "sha256": "57b59e5d12333944b769e90cecdee67abf138f6a9521c2113a85dddc9bdc9c58",
+          "sha256": "f1ccb192af460bfa0db3f5c0d2ebacfe160280dd4ee4100e753026345f348e62",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-13T11:03:43Z",
-          "localizedDescription": "修复 HTML 全屏左侧返回托块。页面缩放改用 70%–120% 六档下拉选项，与回复字号独立。Magpie 账单加载时显示轮换贴纸，确认无额度限制的网关密钥显示 VIP 提示。"
+          "date": "2026-12-13T13:25:00Z",
+          "localizedDescription": "第一段思考开始即显示独立思考框，广义思考框可展开；长时间思考时，右侧持续显示最新片段。仅提供公开摘要的模型会标为“思考摘要”，各段结束后独立收起。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：修复思考框与长流预览",
+      "identifier": "shuheng-chat-020-build47-streaming-thinking",
+      "caption": "第一段思考开始即显示独立思考框，广义思考框可展开；长时间思考时，右侧持续显示最新片段。仅提供公开摘要的模型会标为“思考摘要”，各段结束后独立收起。",
+      "date": "2026-12-13T13:25:00Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：全屏返回、缩放档位与账单贴纸",
       "identifier": "shuheng-chat-020-build46-html-zoom-billing",
