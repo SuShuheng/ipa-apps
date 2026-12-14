@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "54",
-          "size": 12569347,
+          "buildVersion": "55",
+          "size": 12570003,
           "minOSVersion": "17.0",
-          "sha256": "c3fde6b2e1516dba827439637b8b46f25cad8ac1a5ba3193422ac69b983dbded",
+          "sha256": "a5f90e62082e0ffbc2f7ecaa2a7720acf2024fad4410e31dfa978d426be2081f",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T09:29:36Z",
-          "localizedDescription": "新增 HTML 与 SVG 渲染卡片工具、有序图文卡片引用及隔离启动检查；代码示例保持普通代码块。输入框状态栏支持按阶段刷新，完成后显示本轮平均速度，并显示已确认的 Magpie 无限额密钥。"
+          "date": "2026-12-14T10:28:36Z",
+          "localizedDescription": "修复安卓对话列表被过宽内容带动横移的问题；表格及公式仍可单独滑动。修复上一轮请求失败后漏传用户提问及可用附件的问题。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：聊天滚动与上下文修复",
+      "identifier": "shuheng-chat-020-build55-scroll-history",
+      "caption": "修复安卓对话列表被过宽内容带动横移的问题；表格及公式仍可单独滑动。修复上一轮请求失败后漏传用户提问及可用附件的问题。",
+      "date": "2026-12-14T10:28:36Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：渲染卡片与阶段统计",
       "identifier": "shuheng-chat-020-build54-render-artifacts",
