@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "55",
-          "size": 12570003,
+          "buildVersion": "56",
+          "size": 12680638,
           "minOSVersion": "17.0",
-          "sha256": "a5f90e62082e0ffbc2f7ecaa2a7720acf2024fad4410e31dfa978d426be2081f",
+          "sha256": "011f5d9611c375df144f4feed0dd0fe0e9c51a25430b7a8afb04e4500268ed5a",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T10:28:36Z",
-          "localizedDescription": "修复安卓对话列表被过宽内容带动横移的问题；表格及公式仍可单独滑动。修复上一轮请求失败后漏传用户提问及可用附件的问题。"
+          "date": "2026-12-14T11:33:02Z",
+          "localizedDescription": "修复主界面的原生双指误缩放，保留图片缩放。诊断日志按 1 MB 滚动保留，并补充脱敏的流式中断与恢复信息。iOS 长对话回收已读的缓存，临时断连自动接回原请求，不重发可能已被接收的请求。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：长对话续接与日志升级",
+      "identifier": "shuheng-chat-020-build56-stream-reconnect",
+      "caption": "修复主界面的原生双指误缩放，保留图片缩放。诊断日志按 1 MB 滚动保留，并补充脱敏的流式中断与恢复信息。iOS 长对话回收已读的缓存，临时断连自动接回原请求，不重发可能已被接收的请求。",
+      "date": "2026-12-14T11:33:02Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：聊天滚动与上下文修复",
       "identifier": "shuheng-chat-020-build55-scroll-history",
