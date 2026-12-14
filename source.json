@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "53",
-          "size": 12416424,
+          "buildVersion": "54",
+          "size": 12569347,
           "minOSVersion": "17.0",
-          "sha256": "09c839befb655bc024597af040dc0e372c238bea8cccb445179d13a504938d65",
+          "sha256": "c3fde6b2e1516dba827439637b8b46f25cad8ac1a5ba3193422ac69b983dbded",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T05:22:58Z",
-          "localizedDescription": "修复分批正文粘连和 Qwen4 明文思考显示；iOS 流式对话总时限由 10 分钟延长至 30 分钟；HTML 按页授权后支持 SHA-256 校验的国内 CDN 备用源，不内置新增脚本。"
+          "date": "2026-12-14T09:29:36Z",
+          "localizedDescription": "新增 HTML 与 SVG 渲染卡片工具、有序图文卡片引用及隔离启动检查；代码示例保持普通代码块。输入框状态栏支持按阶段刷新，完成后显示本轮平均速度，并显示已确认的 Magpie 无限额密钥。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：渲染卡片与阶段统计",
+      "identifier": "shuheng-chat-020-build54-render-artifacts",
+      "caption": "新增 HTML 与 SVG 渲染卡片工具、有序图文卡片引用及隔离启动检查；代码示例保持普通代码块。输入框状态栏支持按阶段刷新，完成后显示本轮平均速度，并显示已确认的 Magpie 无限额密钥。",
+      "date": "2026-12-14T09:29:36Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：流式对话与国内 CDN 备用源",
       "identifier": "shuheng-chat-020-build53-streaming-cdn",
