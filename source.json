@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "56",
-          "size": 12680638,
+          "buildVersion": "57",
+          "size": 12698300,
           "minOSVersion": "17.0",
-          "sha256": "011f5d9611c375df144f4feed0dd0fe0e9c51a25430b7a8afb04e4500268ed5a",
+          "sha256": "8bc6e0d97dfb1da0dbfa1f712b8ee498ac22d11d4677e7ae473dd3edb397a808",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T11:33:02Z",
-          "localizedDescription": "修复主界面的原生双指误缩放，保留图片缩放。诊断日志按 1 MB 滚动保留，并补充脱敏的流式中断与恢复信息。iOS 长对话回收已读的缓存，临时断连自动接回原请求，不重发可能已被接收的请求。"
+          "date": "2026-12-14T12:55:10Z",
+          "localizedDescription": "新增渲染卡片源码搜索和局部编辑，卡片更新后仍保留原 ID。整卡检查无需再次发送源码，可提示 CDN 兼容性。工具传入参数时即显示调用状态，失败会显示原因。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：渲染卡片与工具状态更新",
+      "identifier": "shuheng-chat-020-build57-render-tools",
+      "caption": "新增渲染卡片源码搜索和局部编辑，卡片更新后仍保留原 ID。整卡检查无需再次发送源码，可提示 CDN 兼容性。工具传入参数时即显示调用状态，失败会显示原因。",
+      "date": "2026-12-14T12:55:10Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：长对话续接与日志升级",
       "identifier": "shuheng-chat-020-build56-stream-reconnect",
