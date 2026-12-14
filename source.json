@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.0",
-          "buildVersion": "52",
-          "size": 12375839,
+          "buildVersion": "53",
+          "size": 12416424,
           "minOSVersion": "17.0",
-          "sha256": "640774092be74a6bd9c159a112468380624b64618c4e4c44cb468d6b60a2e644",
+          "sha256": "09c839befb655bc024597af040dc0e372c238bea8cccb445179d13a504938d65",
           "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T02:31:50Z",
-          "localizedDescription": "侧栏 HTML 预览首次联网时通过深浅色 Liquid Glass 弹窗确认；同一 HTML 可记住所列资源域名的授权，支持撤销。补充 Three.js r158 离线预览。"
+          "date": "2026-12-14T05:22:58Z",
+          "localizedDescription": "修复分批正文粘连和 Qwen4 明文思考显示；iOS 流式对话总时限由 10 分钟延长至 30 分钟；HTML 按页授权后支持 SHA-256 校验的国内 CDN 备用源，不内置新增脚本。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.0：流式对话与国内 CDN 备用源",
+      "identifier": "shuheng-chat-020-build53-streaming-cdn",
+      "caption": "修复分批正文粘连和 Qwen4 明文思考显示；iOS 流式对话总时限由 10 分钟延长至 30 分钟；HTML 按页授权后支持 SHA-256 校验的国内 CDN 备用源，不内置新增脚本。",
+      "date": "2026-12-14T05:22:58Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：HTML 预览联网授权",
       "identifier": "shuheng-chat-020-build52-html-preview-network",
