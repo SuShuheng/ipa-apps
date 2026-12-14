@@ -152,14 +152,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.0",
-          "buildVersion": "57",
-          "size": 12698300,
+          "version": "0.2.1",
+          "buildVersion": "58",
+          "size": 12899925,
           "minOSVersion": "17.0",
-          "sha256": "8bc6e0d97dfb1da0dbfa1f712b8ee498ac22d11d4677e7ae473dd3edb397a808",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.0.ipa",
-          "date": "2026-12-14T12:55:10Z",
-          "localizedDescription": "新增渲染卡片源码搜索和局部编辑，卡片更新后仍保留原 ID。整卡检查无需再次发送源码，可提示 CDN 兼容性。工具传入参数时即显示调用状态，失败会显示原因。"
+          "sha256": "2fbea7545cb313cae39782e3244e48693200d45f27090592ad90f821faabcef7",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.1.ipa",
+          "date": "2026-12-14T17:21:45Z",
+          "localizedDescription": "新增「聊天」与「智能代理」两种模式。开启智能代理后，可在新对话发送首条消息前切换模式。复杂任务可在顶部查看进度；独立浏览器支持切换页面、观察操作和打开卡片副本。历史记录按模式分组，可分别收起。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.1：聊天与智能代理",
+      "identifier": "shuheng-chat-021-build58-agent",
+      "caption": "新增「聊天」与「智能代理」两种模式。开启智能代理后，可在新对话发送首条消息前切换模式。复杂任务可在顶部查看进度；独立浏览器支持切换页面、观察操作和打开卡片副本。历史记录按模式分组，可分别收起。",
+      "date": "2026-12-14T17:21:45Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.0：渲染卡片与工具状态更新",
       "identifier": "shuheng-chat-020-build57-render-tools",
