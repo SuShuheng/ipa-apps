@@ -153,13 +153,13 @@
       "versions": [
         {
           "version": "0.2.1",
-          "buildVersion": "59",
-          "size": 12900032,
+          "buildVersion": "60",
+          "size": 12909657,
           "minOSVersion": "17.0",
-          "sha256": "cd57be26ebed99a215b297a1ead02d5031f01eb68fd630ce3bebceb9761b21d0",
-          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.1-build59.ipa",
-          "date": "2026-12-15T01:40:13Z",
-          "localizedDescription": "修复新对话中轻触「智能代理」后仍停留在「聊天」的问题。首条消息发送前可反复切换，发送后保持该对话的模式。"
+          "sha256": "a3c13d72a404668ca88c1b5f61e4d0e09785b498cf2b4e69927aa41a97374ca3",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ShuHengChat-0.2.1-build60.ipa",
+          "date": "2026-12-15T08:44:41Z",
+          "localizedDescription": "渲染卡片代码检查失败或依赖不兼容时阻止交付，要求在同一张卡片上修复并重新检查；兼容智能代理工具短名，重复编辑与历史卡片修复均设有上限。"
         }
       ]
     },
@@ -428,6 +428,14 @@
     }
   ],
   "news": [
+    {
+      "title": "书蘅 Chat 0.2.1：渲染卡片修复与工具兼容",
+      "identifier": "shuheng-chat-021-build60-agent-loop",
+      "caption": "渲染卡片代码检查失败或依赖不兼容时阻止交付，要求在同一张卡片上修复并重新检查；兼容智能代理工具短名，重复编辑与历史卡片修复均设有上限。",
+      "date": "2026-12-15T08:44:41Z",
+      "tintColor": "#817DA4",
+      "appID": "top.sushuheng.seekdeck"
+    },
     {
       "title": "书蘅 Chat 0.2.1：修复模式切换",
       "identifier": "shuheng-chat-021-build59-mode-fix",
