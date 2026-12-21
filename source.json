@@ -425,6 +425,28 @@
           "localizedDescription": "未经修改的上游 IPA。对应源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
         }
       ]
+    },
+    {
+      "name": "动漫共和国",
+      "bundleIdentifier": "com.example.dongmangongheguo",
+      "developerName": "未核实",
+      "subtitle": "动漫客户端 · IPA 内显示为 Guoguo",
+      "localizedDescription": "此条目链接到书蘅网盘提供的 IPA。包内显示名称为 Guoguo；开发者与官方发行来源未核实，未做实机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/anima-republic.png",
+      "tintColor": "#37A9E5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/AnimaRepublic.ipa",
+          "size": 37208573,
+          "minOSVersion": "12.0",
+          "sha256": "b947cff366f364bd33bdf426d40ef1b212656b4859d16a9cdd58c818cd277f97",
+          "localizedDescription": "SH Market 收录日期：2026 年 12 月 22 日。版本、包大小与 SHA-256 由所链接的 IPA 核对。"
+        }
+      ]
     }
   ],
   "news": [
