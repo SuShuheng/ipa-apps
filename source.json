@@ -451,6 +451,14 @@
   ],
   "news": [
     {
+      "title": "SH Market 收录：动漫共和国",
+      "identifier": "anima-republic-100-build1-added",
+      "caption": "已收录 1.0.0（Build 1），包内名称为 Guoguo。开发者与官方发行来源未核实，未做真机安装验证。",
+      "date": "2026-12-22T09:34:23Z",
+      "tintColor": "#37A9E5",
+      "appID": "com.example.dongmangongheguo"
+    },
+    {
       "title": "书蘅 Chat 0.2.1：渲染卡片修复与工具兼容",
       "identifier": "shuheng-chat-021-build60-agent-loop",
       "caption": "渲染卡片代码检查失败或依赖不兼容时阻止交付，要求在同一张卡片上修复并重新检查；兼容智能代理工具短名，重复编辑与历史卡片修复均设有上限。",
