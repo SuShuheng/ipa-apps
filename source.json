@@ -447,9 +447,88 @@
           "localizedDescription": "SH Market 收录日期：2026 年 12 月 22 日。版本、包大小与 SHA-256 由所链接的 IPA 核对。"
         }
       ]
+    },
+    {
+      "name": "191 壁纸",
+      "bundleIdentifier": "bz.191",
+      "developerName": "未核实",
+      "subtitle": "壁纸应用",
+      "localizedDescription": "书蘅网盘提供的 191 壁纸 IPA，版本和系统要求已核对；开发者与官方发行来源未核实。未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/191-wallpaper.png",
+      "tintColor": "#135B86",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.0.2",
+          "buildVersion": "385",
+          "date": "2026-12-24",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/191bz-3.0.2(385).ipa",
+          "size": 23655447,
+          "minOSVersion": "26.0",
+          "sha256": "e34787c3eb3771a820c4cdc7788a4a8aa3e9e8abbf05092a06c62bf8b9a949f9",
+          "localizedDescription": "SH Market 收录日期：2026 年 12 月 24 日。IPA 元数据、大小和 SHA-256 已核对。"
+        }
+      ]
+    },
+    {
+      "name": "TendiesWallpaper",
+      "bundleIdentifier": "com.tendieswallpaper",
+      "developerName": "TendiesWallpaper",
+      "subtitle": "PosterBoard 动态锁屏壁纸工具",
+      "localizedDescription": "浏览和导入 .tendies 动态壁纸包；镜像与上游 v3.5.2（Build 231）的 SHA-256 一致。安装时保留 App Group；实际壁纸写入功能的系统兼容性请参阅上游说明。未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/tendies-wallpaper.png",
+      "tintColor": "#ED8029",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "3.5.2",
+          "buildVersion": "231",
+          "date": "2026-12-24",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/TendiesWallpaper-v3.5.2-231.ipa",
+          "size": 14357122,
+          "minOSVersion": "17.0",
+          "sha256": "b983d59c8f0d6f0aceb75b65e4d777e1377eed0db459292044af638aed5cc4ed",
+          "localizedDescription": "与上游 v3.5.2（Build 231）发布包校验值一致；保留 App Group。上游说明：https://tendieswallpaper.com/application/tendieswallpaper-ipa"
+        }
+      ]
+    },
+    {
+      "name": "囧次元",
+      "bundleIdentifier": "com.ruib.miaoshang",
+      "developerName": "未核实",
+      "subtitle": "动漫主题应用",
+      "localizedDescription": "书蘅网盘提供的囧次元 IPA；开发者、官方发行来源及内容授权未核实。未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/jiongciyuan.png",
+      "tintColor": "#EF731C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7",
+          "buildVersion": "1",
+          "date": "2026-12-24",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/%E5%9B%A7%E6%AC%A1%E5%85%83_1.7.ipa",
+          "size": 18728798,
+          "minOSVersion": "12.0",
+          "sha256": "b1e3c4a43923c12bedbc1bab70d5a11d979c0b94dd7d3a57107ff79cbe0d2e92",
+          "localizedDescription": "SH Market 收录日期：2026 年 12 月 24 日。IPA 元数据、大小和 SHA-256 已核对。"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "SH Market 本次新增 3 款应用",
+      "identifier": "shmarket-20261224-ipa-three-apps",
+      "caption": "新增 191 壁纸 3.0.2（Build 385）、TendiesWallpaper 3.5.2（Build 231）和囧次元 1.7（Build 1）。均已核对 IPA 元数据与 SHA-256，未做真机安装验证。",
+      "date": "2026-12-24T13:26:02Z",
+      "tintColor": "#167D64"
+    },
     {
       "title": "SH Market 收录：动漫共和国",
       "identifier": "anima-republic-100-build1-added",
