@@ -651,9 +651,39 @@
           "localizedDescription": "上游现已无 IPA 发行附件；与公开历史镜像 SHA-256 一致，官方原包哈希未独立确认。 上游资料：https://github.com/Reukix/Reloc/releases/tag/v1.0.7；对应源码或校验说明：https://github.com/Reukix/Reloc/tree/v1.0.7"
         }
       ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "侧载应用 JIT 启用器",
+      "localizedDescription": "开源设备端调试与 JIT 工具，用于为支持的侧载应用启用 JIT。需要 iOS / iPadOS 17.4 起、有效配对文件和回环 VPN。若在 LiveContainer 中部署，需依上游指引使用另一容器或多任务支持；iOS 26 及以上的实际兼容性取决于目标应用及 JIT 脚本。请勿公开配对文件。与上游正式 IPA 的 SHA-256 一致，未做真机测试。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/stikdebug.png",
+      "tintColor": "#2076D6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-16T06:07:23Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "minOSVersion": "17.4",
+          "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+          "localizedDescription": "3.4.0（Build 1），与上游正式发行附件字节一致。上游发行：https://github.com/StikDebug/StikDebug/releases/tag/3.4.0；对应源码（AGPL-3.0）：https://github.com/StikDebug/StikDebug/tree/3.4.0"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "SH Market 新增 StikDebug 3.4.0",
+      "identifier": "shmarket-20261226-stikdebug-340",
+      "caption": "新增 StikDebug 3.4.0（Build 1），开源设备端 JIT 启用器，最低 iOS / iPadOS 17.4。书蘅网盘原包 SHA-256 与上游一致；未做真机测试。",
+      "date": "2026-12-26T14:36:53Z",
+      "tintColor": "#167D64",
+      "appID": "com.stik.stikdebug"
+    },
     {
       "title": "SH Market 本次新增 6 款应用",
       "identifier": "shmarket-20261226-ipa-six-apps",
