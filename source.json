@@ -519,9 +519,148 @@
           "localizedDescription": "SH Market 收录日期：2026 年 12 月 24 日。IPA 元数据、大小和 SHA-256 已核对。"
         }
       ]
+    },
+    {
+      "name": "抖多 (DouDuo)",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端，支持视频、直播、搜索及收藏；非抖音官方应用。 与上游发行附件 SHA-256 一致；未签名，需自行签名。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/douduo.png",
+      "tintColor": "#161616",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "162",
+          "date": "2026-12-26T12:34:08Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361,
+          "minOSVersion": "26.0",
+          "sha256": "50b66ea9f3c0d163d9b2a8bf9ca9eb0be914e75b86b2f8704b8707e6f4e729b1",
+          "localizedDescription": "与上游发行附件 SHA-256 一致；未签名，需自行签名。 上游资料：https://github.com/81199000/DouDuo/releases/tag/v3.2.0；对应源码或校验说明：https://github.com/81199000/DouDuo/tree/v3.2.0"
+        }
+      ]
+    },
+    {
+      "name": "Drift",
+      "bundleIdentifier": "com.sociart.drift",
+      "developerName": "soci-art",
+      "subtitle": "交互壁纸与视频壁纸",
+      "localizedDescription": "开源交互壁纸和视频壁纸工具，实际壁纸写入方式取决于系统版本与签名权限。 与上游发行附件 SHA-256 一致；未签名，部分功能依赖系统兼容性及 App Group，请先查阅上游说明。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/drift.png",
+      "tintColor": "#5965AD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.5.7",
+          "buildVersion": "1",
+          "date": "2026-12-26T12:34:24Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Drift-3.5.7-unsigned.ipa",
+          "size": 12906059,
+          "minOSVersion": "17.0",
+          "sha256": "f1bef2cb0a0a578cdc2391998b2f9c2a9f6486a0a492a7a95665b74cacef049f",
+          "localizedDescription": "与上游发行附件 SHA-256 一致；未签名，部分功能依赖系统兼容性及 App Group，请先查阅上游说明。 上游资料：https://github.com/soci-art/Drift/releases/tag/v3.5.7；对应源码或校验说明：https://github.com/soci-art/Drift/tree/v3.5.7"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store 应用下载与管理工具",
+      "localizedDescription": "用于查找、下载和管理自己已获授权的 App Store 应用及历史版本，非 Apple 官方应用。 与上游公开发行附件 SHA-256 一致；未签名。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/ipadn.png",
+      "tintColor": "#3478F6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-12-26T12:34:51Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "minOSVersion": "16.0",
+          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
+          "localizedDescription": "与上游公开发行附件 SHA-256 一致；未签名。 上游资料：https://github.com/mengangs/ipadn/releases/tag/v2.3.5；对应源码或校验说明：https://github.com/mengangs/ipadn/tree/v2.3.5"
+        }
+      ]
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "subtitle": "智能手机系统模拟器",
+      "localizedDescription": "实验性虚拟手机模拟器，可运行受支持的系统镜像；部分平台尚未完整支持，镜像须自行依法取得。 与上游 2026-12-25 历史 Build 73 发布包 SHA-256、Git 对象及文件大小一致；同版本后续重建包哈希不同。Ad hoc 包需重新签名。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/ephone.png",
+      "tintColor": "#327B73",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.6",
+          "buildVersion": "73",
+          "date": "2026-12-26T12:34:54Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/ePhone-2.2.6-adhoc.ipa",
+          "size": 63015964,
+          "minOSVersion": "15.0",
+          "sha256": "86313e0f86724fccc774390beaacba185e205205b8d1c38751470a3092508997",
+          "localizedDescription": "与上游 2026-12-25 历史 Build 73 发布包 SHA-256、Git 对象及文件大小一致；同版本后续重建包哈希不同。Ad hoc 包需重新签名。 上游资料：https://github.com/ePhone-ios/ePhone/tree/d0304e1820015462ead60274c3a6f8dde0c497e0；对应源码或校验说明：https://github.com/ePhone-ios/ePhone/blob/d0304e1820015462ead60274c3a6f8dde0c497e0/docs/download/SHA256.txt"
+        }
+      ]
+    },
+    {
+      "name": "LaunchShield",
+      "bundleIdentifier": "com.sociart.launchshield",
+      "developerName": "soci-art",
+      "subtitle": "开屏广告缓存管理工具",
+      "localizedDescription": "开源工具，可扫描、备份和管理应用开屏广告缓存。涉及系统权限及应用数据，使用前请查阅上游兼容说明并备份。 与上游发行附件 SHA-256 一致；未签名，部分功能依赖系统兼容性和签名权限。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/launchshield.png",
+      "tintColor": "#3979AB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.5",
+          "buildVersion": "1",
+          "date": "2026-12-26T12:35:00Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/LaunchShield-0.4.5-unsigned.ipa",
+          "size": 3340995,
+          "minOSVersion": "17.0",
+          "sha256": "a24fd1c99a377bfa4c28aa97b4a4281bb29a059eb7d4008e5ba5bbea71abe30d",
+          "localizedDescription": "与上游发行附件 SHA-256 一致；未签名，部分功能依赖系统兼容性和签名权限。 上游资料：https://github.com/soci-art/LaunchShield/releases/tag/v0.4.5；对应源码或校验说明：https://github.com/soci-art/LaunchShield/tree/v0.4.5"
+        }
+      ]
+    },
+    {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "Reukix",
+      "subtitle": "本机定位模拟研究工具",
+      "localizedDescription": "面向通信协议研究、应用开发调试和合法测试的定位模拟工具；遵守第三方服务条款。 上游现已无 IPA 发行附件；与公开历史镜像 SHA-256 一致，官方原包哈希未独立确认。 未做真机安装验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/reloc.png",
+      "tintColor": "#287D8C",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-12-26T12:35:01Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/Reloc-1.0.7.ipa",
+          "size": 4749498,
+          "minOSVersion": "16.0",
+          "sha256": "8282897c8a3053e326fb21c1cf577fd6463b49a71abd6b1bea8676b38f2aa775",
+          "localizedDescription": "上游现已无 IPA 发行附件；与公开历史镜像 SHA-256 一致，官方原包哈希未独立确认。 上游资料：https://github.com/Reukix/Reloc/releases/tag/v1.0.7；对应源码或校验说明：https://github.com/Reukix/Reloc/tree/v1.0.7"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "SH Market 本次新增 6 款应用",
+      "identifier": "shmarket-20261226-ipa-six-apps",
+      "caption": "新增 抖多 3.2.0、Drift 3.5.7、iPadn 2.3.5、ePhone 2.2.6（Build 73 历史构建）、LaunchShield 0.4.5 和 Reloc 1.0.7。安装包元数据及 SHA-256 已核对；Reloc 为历史镜像，官方原包哈希未独立确认，均未做真机安装验证。",
+      "date": "2026-12-26T12:43:26Z",
+      "tintColor": "#167D64"
+    },
     {
       "title": "SH Market 本次新增 3 款应用",
       "identifier": "shmarket-20261224-ipa-three-apps",
