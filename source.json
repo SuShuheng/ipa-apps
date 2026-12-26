@@ -251,6 +251,28 @@
       ]
     },
     {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "UTM Team",
+      "subtitle": "支持 JIT 的虚拟机",
+      "localizedDescription": "UTM 普通版基于 QEMU，在 iPhone 和 iPad 上运行受支持的系统镜像。需使用开发签名并配置兼容的 JIT 启用工具；不同系统及设备的实际兼容性有所差异。此 IPA 不含 Hypervisor 特权，不附带系统镜像；与已收录的 UTM SE 分开安装。未做真机验证。",
+      "iconURL": "https://sushuheng.github.io/ipa-apps/assets/utm.png",
+      "tintColor": "#5269DB",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/UTM-5.0.9-2.ipa",
+          "size": 150730029,
+          "minOSVersion": "15.0",
+          "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5",
+          "localizedDescription": "普通 iOS/iPadOS 发行附件 UTM.ipa，未经修改，与上游 SHA-256 一致。上游发行：https://github.com/utmapp/UTM/releases/tag/v5.0.9-2；对应源码与构建材料：https://github.com/utmapp/UTM/tree/3d4b8d8cb1ce93a8b1a9610695c12487685f0c15；源码与版权说明：https://cnb.cool/sushuheng.top/pan/-/releases/download/ipa-app/SH-Market-20261208-open-source-notices.md"
+        }
+      ]
+    },
+    {
       "name": "Saber",
       "bundleIdentifier": "com.adilhanney.saber",
       "developerName": "Adil Hanney",
@@ -676,6 +698,14 @@
     }
   ],
   "news": [
+    {
+      "title": "SH Market 新增 UTM 5.0.9（JIT 版）",
+      "identifier": "shmarket-20261227-utm-509",
+      "caption": "新增 UTM 普通 JIT 版 5.0.9（Build 132），iOS / iPadOS 15.0 起；保留原 UTM SE。IPA SHA-256 与上游一致，需要开发签名和兼容的 JIT 启用工具；未做真机安装验证。",
+      "date": "2026-12-26T18:25:08Z",
+      "tintColor": "#5269DB",
+      "appID": "com.utmapp.UTM"
+    },
     {
       "title": "SH Market 新增 StikDebug 3.4.0",
       "identifier": "shmarket-20261226-stikdebug-340",
